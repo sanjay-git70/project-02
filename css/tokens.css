@@ -1,0 +1,92 @@
+:root {
+  /* Fonts */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* 60-30-10 Palette — Light (Nordic Botanical) */
+  --bg-canvas: #f7f9f8;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eef2f0;
+  --bg-elevated: #ffffff;
+  --border-hairline: #dce4e0;
+  --border-strong: #c4d0ca;
+
+  --text-primary: #16211d;
+  --text-secondary: #4e6059;
+  --text-tertiary: #667871;
+
+  --accent: #1b5e4b;
+  --accent-hover: #144a3b;
+  --accent-soft: #e6f1ed;
+  --accent-ink: #ffffff;
+
+  --status-ok: #1b6b4a;
+  --status-ok-bg: #e8f3ee;
+  --status-warn: #9c4a1a;
+  --status-warn-bg: #f9eee7;
+  --status-danger: #a62c2b;
+  --status-danger-bg: #fbeceb;
+
+  --glass-bg: rgba(247, 249, 248, 0.88);
+  --scrim: rgba(12, 22, 18, 0.52);
+
+  /* Radii & Spacing */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Dimensions */
+  --topbar-h: 52px;
+  --bottomnav-h: 62px;
+  --sidebar-w: 236px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-med: 220ms;
+
+  /* Elevation — single subtle level */
+  --shadow-card: 0 1px 2px rgba(22, 33, 29, 0.04), 0 4px 12px rgba(22, 33, 29, 0.03);
+  --shadow-sheet: 0 -8px 32px rgba(15, 25, 21, 0.14);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0f1513;
+  --bg-surface: #17201d;
+  --bg-subtle: #1f2b27;
+  --bg-elevated: #1c2623;
+  --border-hairline: #293833;
+  --border-strong: #394d46;
+
+  --text-primary: #edf3f0;
+  --text-secondary: #a2b4ad;
+  --text-tertiary: #7f948c;
+
+  --accent: #52b898;
+  --accent-hover: #67c7a9;
+  --accent-soft: #1d352d;
+  --accent-ink: #0b1512;
+
+  --status-ok: #65c99f;
+  --status-ok-bg: #173026;
+  --status-warn: #e9a16c;
+  --status-warn-bg: #32241a;
+  --status-danger: #f08988;
+  --status-danger-bg: #361e1e;
+
+  --glass-bg: rgba(15, 21, 19, 0.88);
+  --scrim: rgba(0, 0, 0, 0.66);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sheet: 0 -10px 36px rgba(0, 0, 0, 0.45);
+}
